@@ -1,0 +1,111 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "name": "Basic Connect",
+      "speed": "50 Mbps",
+      "monthlyPrice": 39.99,
+      "setupFee": 99.99,
+      "description": "Perfect for light browsing and streaming",
+      "popular": false,
+      "features": {
+        "internetSpeed": "50 Mbps",
+        "dataAllowance": "Unlimited",
+        "wifiIncluded": true,
+        "technicalSupport": "Basic",
+        "installationIncluded": true,
+        "streamingDevices": 2,
+        "securitySuite": false,
+        "staticIP": false,
+        "prioritySupport": false
+      }
+    },
+    {
+      "id": "standard",
+      "name": "Standard Connect",
+      "speed": "100 Mbps",
+      "monthlyPrice": 59.99,
+      "setupFee": 79.99,
+      "description": "Great for families and home offices",
+      "popular": true,
+      "features": {
+        "internetSpeed": "100 Mbps",
+        "dataAllowance": "Unlimited",
+        "wifiIncluded": true,
+        "technicalSupport": "24/7",
+        "installationIncluded": true,
+        "streamingDevices": 4,
+        "securitySuite": true,
+        "staticIP": false,
+        "prioritySupport": false
+      }
+    },
+    {
+      "id": "premium",
+      "name": "Premium Connect",
+      "speed": "300 Mbps",
+      "monthlyPrice": 89.99,
+      "setupFee": 49.99,
+      "description": "Ultimate speed for power users",
+      "popular": false,
+      "features": {
+        "internetSpeed": "300 Mbps",
+        "dataAllowance": "Unlimited",
+        "wifiIncluded": true,
+        "technicalSupport": "24/7 Priority",
+        "installationIncluded": true,
+        "streamingDevices": 8,
+        "securitySuite": true,
+        "staticIP": true,
+        "prioritySupport": true
+      }
+    }
+  ],
+  "featuresList": [
+    {
+      "key": "internetSpeed",
+      "name": "Internet Speed",
+      "description": "Download speed available"
+    },
+    {
+      "key": "dataAllowance",
+      "name": "Data Allowance",
+      "description": "Monthly data limit"
+    },
+    {
+      "key": "wifiIncluded",
+      "name": "WiFi Router Included",
+      "description": "Free WiFi router with installation"
+    },
+    {
+      "key": "technicalSupport",
+      "name": "Technical Support",
+      "description": "Customer support availability"
+    },
+    {
+      "key": "installationIncluded",
+      "name": "Professional Installation",
+      "description": "Free professional installation"
+    },
+    {
+      "key": "streamingDevices",
+      "name": "Streaming Devices",
+      "description": "Recommended number of streaming devices"
+    },
+    {
+      "key": "securitySuite",
+      "name": "Security Suite",
+      "description": "Internet security and antivirus"
+    },
+    {
+      "key": "staticIP",
+      "name": "Static IP Address",
+      "description": "Fixed IP address for your connection"
+    },
+    {
+      "key": "prioritySupport",
+      "name": "Priority Support",
+      "description": "Fast-track customer support"
+    }
+  ]
+}
