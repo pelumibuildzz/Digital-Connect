@@ -1,6 +1,7 @@
 import PlanCard from "./plan-card";
 import FeatureRow from "./feature-row";
 import plansData from "../../data/residential-plans.json";
+import contact from "../../data/contact.json";
 
 const ResidentialPlansScreen = () => {
   const { plans, featuresList } = plansData;
@@ -70,9 +71,9 @@ const ResidentialPlansScreen = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 className="bg-accent text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors"
-                href="tel:5551234567"
+                href={`tel:${contact.phoneNumber}`}
               >
-                Call (555) 123-4567
+                Call {contact.phoneNumber}
               </a>
             </div>
           </div>

@@ -1,0 +1,64 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "category": "General",
+      "question": "What internet speeds do you offer?",
+      "answer": "We offer a range of speeds from 50 Mbps to 1 Gbps to suit different needs. Our Basic Connect plan offers 50 Mbps, Standard Connect provides 100 Mbps, and Premium Connect delivers 300 Mbps. For businesses, we offer custom enterprise solutions up to 1 Gbps."
+    },
+    {
+      "id": 2,
+      "category": "Billing",
+      "question": "How much does installation cost?",
+      "answer": "Installation fees vary by plan. Our Basic Connect has a ₦99.99 setup fee, Standard Connect is ₦79.99, and Premium Connect is ₦49.99. All installations include professional setup of your modem, router, and Wi-Fi configuration."
+    },
+    {
+      "id": 3,
+      "category": "Technical",
+      "question": "Do you provide 24/7 technical support?",
+      "answer": "Yes! Our Standard and Premium Connect plans include 24/7 technical support. Basic Connect customers receive support during business hours (8 AM - 8 PM). All customers can access our online help center and submit tickets anytime."
+    },
+    {
+      "id": 4,
+      "category": "General",
+      "question": "Is there a data cap on your plans?",
+      "answer": "No, all our residential plans come with unlimited data. You can browse, stream, game, and work without worrying about data limits or overage charges."
+    },
+    {
+      "id": 5,
+      "category": "Technical",
+      "question": "What equipment is included?",
+      "answer": "All plans include a high-performance modem and Wi-Fi router at no additional cost. Premium customers also receive advanced security suite software. Equipment remains ours, but you can purchase it at the end of your contract if desired."
+    },
+    {
+      "id": 6,
+      "category": "Billing",
+      "question": "Can I change my plan later?",
+      "answer": "Absolutely! You can upgrade or downgrade your plan at any time. Upgrades take effect immediately, while downgrades take effect at your next billing cycle. There are no change fees for plan modifications."
+    },
+    {
+      "id": 7,
+      "category": "General",
+      "question": "How long does installation take?",
+      "answer": "Most installations are completed within 2-4 hours. Our technicians will schedule a convenient time and provide a 2-hour arrival window. In some cases, additional work may be needed, which we'll discuss upfront."
+    },
+    {
+      "id": 8,
+      "category": "Technical",
+      "question": "What if I experience internet outages?",
+      "answer": "We maintain 99.9% uptime and proactively monitor our network. If you experience issues, check our status page first, then contact support. Most issues are resolved within 2-4 hours, and we provide service credits for extended outages."
+    },
+    {
+      "id": 9,
+      "category": "Billing",
+      "question": "Do you offer contract discounts?",
+      "answer": "Yes! Sign up for a 12-month contract and save 10% on your monthly bill. 24-month contracts save 15%. Month-to-month service is available at standard rates with no early termination fees."
+    },
+    {
+      "id": 10,
+      "category": "General",
+      "question": "Can I use my own router?",
+      "answer": "Yes, you can use your own router, but we recommend using our provided equipment for optimal performance and support. If you use your own router, our technical support will be limited to the connection point at our modem."
+    }
+  ]
+}

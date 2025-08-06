@@ -1,0 +1,214 @@
+{
+  "troubleshooting": [
+    {
+      "id": 1,
+      "category": "Connection",
+      "title": "No Internet Connection",
+      "description": "Your device shows no internet connection or limited connectivity.",
+      "difficulty": "Easy",
+      "estimatedTime": "5-10 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Check if your modem and router power lights are on",
+          "details": "Look for solid green or blue lights on both devices. If they're off, check power connections."
+        },
+        {
+          "step": 2,
+          "instruction": "Restart your modem and router",
+          "details": "Unplug both devices for 30 seconds, then plug in modem first, wait 2 minutes, then plug in router."
+        },
+        {
+          "step": 3,
+          "instruction": "Check cable connections",
+          "details": "Ensure all cables are securely connected. The ethernet cable should be firmly connected from modem to router."
+        },
+        {
+          "step": 4,
+          "instruction": "Test with different device",
+          "details": "Try connecting another device to see if the issue is device-specific or network-wide."
+        },
+        {
+          "step": 5,
+          "instruction": "Contact support if issue persists",
+          "details": "If none of the above steps work, there may be a service outage or technical issue requiring assistance."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Speed",
+      "title": "Slow Internet Speed",
+      "description": "Your internet is working but running slower than expected.",
+      "difficulty": "Medium",
+      "estimatedTime": "10-15 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Run a speed test",
+          "details": "Use speedtest.net or fast.com to measure your current internet speed. Test from multiple devices."
+        },
+        {
+          "step": 2,
+          "instruction": "Close unnecessary applications",
+          "details": "Close streaming services, downloads, and other bandwidth-heavy applications running in the background."
+        },
+        {
+          "step": 3,
+          "instruction": "Check Wi-Fi signal strength",
+          "details": "Move closer to the router or check if there are obstacles blocking the signal. Consider switching to 5GHz band if available."
+        },
+        {
+          "step": 4,
+          "instruction": "Update your network drivers",
+          "details": "Ensure your device's network drivers are up to date. This is especially important for older devices."
+        },
+        {
+          "step": 5,
+          "instruction": "Restart your router",
+          "details": "Unplug your router for 30 seconds and plug it back in. Wait 2-3 minutes for it to fully restart."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Wi-Fi",
+      "title": "Can't Connect to Wi-Fi",
+      "description": "Your device can see the Wi-Fi network but won't connect.",
+      "difficulty": "Easy",
+      "estimatedTime": "5-10 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Verify Wi-Fi password",
+          "details": "Double-check that you're entering the correct Wi-Fi password. It's usually found on a sticker on your router."
+        },
+        {
+          "step": 2,
+          "instruction": "Forget and reconnect to network",
+          "details": "In your device's Wi-Fi settings, forget the network and then reconnect by entering the password again."
+        },
+        {
+          "step": 3,
+          "instruction": "Restart your device's Wi-Fi",
+          "details": "Turn Wi-Fi off and on again on your device, or toggle airplane mode on and off."
+        },
+        {
+          "step": 4,
+          "instruction": "Check for interference",
+          "details": "Other devices like microwaves or baby monitors can interfere with Wi-Fi. Try moving closer to the router."
+        },
+        {
+          "step": 5,
+          "instruction": "Reset network settings",
+          "details": "As a last resort, reset your device's network settings. Note that this will remove all saved Wi-Fi passwords."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Equipment",
+      "title": "Router Not Working",
+      "description": "Your router appears to be malfunctioning or not responding.",
+      "difficulty": "Medium",
+      "estimatedTime": "15-20 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Check power and connections",
+          "details": "Ensure the router is plugged in and all cables are securely connected. Look for any loose connections."
+        },
+        {
+          "step": 2,
+          "instruction": "Perform a power cycle",
+          "details": "Unplug the router for 60 seconds, then plug it back in. Wait 3-5 minutes for it to fully boot up."
+        },
+        {
+          "step": 3,
+          "instruction": "Check status lights",
+          "details": "Most routers have status lights indicating power, internet, and Wi-Fi. Refer to your router manual for light meanings."
+        },
+        {
+          "step": 4,
+          "instruction": "Factory reset (if necessary)",
+          "details": "If the router is still not responding, try a factory reset using the reset button. Hold for 10-15 seconds while powered on."
+        },
+        {
+          "step": 5,
+          "instruction": "Contact technical support",
+          "details": "If the router still doesn't work after these steps, it may need replacement. Contact our technical support team."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Streaming",
+      "title": "Video Buffering Issues",
+      "description": "Videos are buffering frequently or taking long to load.",
+      "difficulty": "Easy",
+      "estimatedTime": "5-10 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Check your internet speed",
+          "details": "Run a speed test to ensure you have sufficient bandwidth for streaming (25+ Mbps for 4K, 5+ Mbps for HD)."
+        },
+        {
+          "step": 2,
+          "instruction": "Close other applications",
+          "details": "Stop other devices or applications that might be using bandwidth, such as downloads or other streaming services."
+        },
+        {
+          "step": 3,
+          "instruction": "Lower video quality",
+          "details": "Temporarily reduce the video quality in your streaming app settings to see if buffering improves."
+        },
+        {
+          "step": 4,
+          "instruction": "Use wired connection",
+          "details": "If possible, connect your streaming device directly to the router with an ethernet cable for a more stable connection."
+        },
+        {
+          "step": 5,
+          "instruction": "Clear app cache",
+          "details": "Clear the cache and data for your streaming app, or try using a different streaming app to test."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category": "Email",
+      "title": "Email Not Working",
+      "description": "Unable to send or receive emails through your email client.",
+      "difficulty": "Medium",
+      "estimatedTime": "10-15 minutes",
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Check internet connection",
+          "details": "Verify that your internet connection is working by visiting a website or testing with another app."
+        },
+        {
+          "step": 2,
+          "instruction": "Verify email settings",
+          "details": "Double-check your incoming and outgoing server settings, ports, and security settings in your email client."
+        },
+        {
+          "step": 3,
+          "instruction": "Check email account status",
+          "details": "Log into your email account through a web browser to ensure the account itself is working properly."
+        },
+        {
+          "step": 4,
+          "instruction": "Update email client",
+          "details": "Ensure your email client is updated to the latest version, as older versions may have compatibility issues."
+        },
+        {
+          "step": 5,
+          "instruction": "Contact email provider",
+          "details": "If the issue persists, contact your email service provider as there may be server-side issues."
+        }
+      ]
+    }
+  ]
+}

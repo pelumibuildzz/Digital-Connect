@@ -1,0 +1,61 @@
+{
+    "phoneNumber": "+234 (555) 123-4567",
+    "email": "info@digitalconnect.com",
+    "address": "123 Digital St, Lagos, Nigeria",
+    "company": {
+        "name": "Digital Connect",
+        "description": "Nigeria's most reliable internet service provider"
+    },
+    "phoneNumbers": [
+        {
+            "type": "Customer Support",
+            "number": "+234 (555) 123-4567",
+            "available": "24/7"
+        },
+        {
+            "type": "Sales",
+            "number": "+234 (555) 123-4568",
+            "available": "Mon-Fri 8AM-6PM"
+        }
+    ],
+    "emails": [
+        {
+            "type": "General Support",
+            "address": "support@digitalconnect.com",
+            "description": "For general inquiries and customer support"
+        },
+        {
+            "type": "Sales",
+            "address": "sales@digitalconnect.com",
+            "description": "For new subscriptions and plan upgrades"
+        }
+    ],
+    "addresses": [
+        {
+            "type": "Headquarters",
+            "street": "123 Digital St",
+            "city": "Lagos",
+            "state": "Lagos State",
+            "country": "Nigeria",
+            "postalCode": "100001",
+            "hours": "Mon-Fri 8AM-6PM, Sat 9AM-2PM"
+        }
+    ],
+    "socialMedia": [
+        {
+            "platform": "X",
+            "handle": "@DigitalConnectNG",
+            "url": "https://x.com/digitalconnectng"
+        },
+        {
+            "platform": "Facebook",
+            "handle": "Digital Connect Nigeria",
+            "url": "https://facebook.com/digitalconnectng"
+        },
+        {
+            "platform": "Instagram",
+            "handle": "@digitalconnectng",
+            "url": "https://instagram.com/digitalconnectng"
+        }
+    ]
+}

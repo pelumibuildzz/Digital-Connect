@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Roboto } from "next/font/google";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 
 const roboto = Roboto({
   subsets: ["latin"],
@@ -14,6 +15,14 @@ const Navbar = () => {
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
+  };
+
+  const pathname = usePathname();
+
+  const getLinkClassName = (href) => {
+    return pathname === href
+      ? "border-b-[1px] border-accent text-accent p-[.6rem]"
+      : "text-secondary/60 hover:text-secondary/80 transition-colors p-[.6rem]";
   };
 
   return (
@@ -35,28 +44,22 @@ const Navbar = () => {
 
         <ul className="flex justify-center space-x-10 text-[.8rem] lg:text-[1rem]">
           <li>
-            <Link href="/plans" className="hover:text-accent transition-colors">
+            <Link href="/plans" className={getLinkClassName("/plans")}>
               Plans & Pricing
             </Link>
           </li>
           <li>
-            <Link
-              href="/support"
-              className="hover:text-accent transition-colors"
-            >
+            <Link href="/support" className={getLinkClassName("/support")}>
               Customer Support
             </Link>
           </li>
           <li>
-            <Link href="/about" className="hover:text-accent transition-colors">
+            <Link href="/about" className={getLinkClassName("/about")}>
               About Us
             </Link>
           </li>
           <li>
-            <Link
-              href="/contact"
-              className="hover:text-accent transition-colors"
-            >
+            <Link href="/contact" className={getLinkClassName("/contact")}>
               Contact Us
             </Link>
           </li>
